@@ -1,0 +1,39 @@
+[
+  {
+    "id": 1,
+    "hours": 9,
+    "minutes": 0,
+    "daysOfWeek": false,
+    "image":false,
+    "button": {
+      "text": {
+  "en-US": "Open the app",
+  "fr-FR": "Ouvrir l'application",
+  "de-DE": "App öffnen",
+  "es-ES": "Abrir la aplicación",
+  "ar-SA": "افتح التطبيق",
+  "pt-PT": "Abrir a aplicação",
+  "zh-CN": "打开应用"
+}
+
+    },
+    "title": {
+  "en-US": "Reminder from Faith",
+  "fr-FR": "Rappel de la Foi",
+  "de-DE": "Erinnerung aus dem Glauben",
+  "es-ES": "Recordatorio de la Fe",
+  "ar-SA": "تذكير من الإيمان",
+  "pt-PT": "Lembrete da Fé",
+  "zh-CN": "信仰的提醒"
+},
+    "titleSub": {
+  "en-US": "Take a moment to open the app to find peace and reconnect with Allah.",
+  "fr-FR": "Prenez un instant pour ouvrir l’application, retrouver la sérénité et vous reconnecter à Allah.",
+  "de-DE": "Nehmen Sie sich einen Moment Zeit, um die App zu öffnen, Ruhe zu finden und sich mit Allah zu verbinden.",
+  "es-ES": "Dedica un momento a abrir la aplicación para encontrar paz y reconectarte con Allah.",
+  "ar-SA": "خذ لحظة لفتح التطبيق لتجد السكينة وتتصل بالله.",
+  "pt-PT": "Reserve um momento para abrir a aplicação, encontrar paz e reconectar-se com Allah.",
+  "zh-CN": "花一点时间打开应用，找到宁静并与真主重新连接。"
+}
+  }
+]
